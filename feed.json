@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "fall-2026-registration",
+      "type": "article",
+      "title": "Регистрация на осенний семестр",
+      "description": "Открылась регистрация на дисциплины. Внутри сроки, важные даты и короткая инструкция.",
+      "githubUrl": "https://github.com/nhslo/-CSE5072--home11/blob/main/content/fall-2026-registration.md",
+      "source": "Satbayev University",
+      "category": "news",
+      "publishedAt": "2026-08-15",
+      "featured": true,
+      "tags": ["news", "registration"]
+    },
+    {
+      "id": "how-to-iup",
+      "type": "article",
+      "title": "Как заполнить ИУП",
+      "description": "Пошаговая инструкция для студентов: где открыть, что выбрать и как проверить данные.",
+      "githubUrl": "https://github.com/nhslo/-CSE5072--home11/blob/main/content/how-to-iup.md",
+      "source": "Satbayev University",
+      "category": "instruction",
+      "publishedAt": "2026-08-10",
+      "tags": ["iup", "guide"]
+    },
+    {
+      "id": "winter-update",
+      "type": "article",
+      "title": "Обновление приложения 2.1",
+      "description": "Что изменилось в приложении: календарь, Content Center, темы и улучшения профиля.",
+      "githubUrl": "https://github.com/nhslo/-CSE5072--home11/blob/main/content/winter-update.md",
+      "source": "App Team",
+      "category": "update",
+      "publishedAt": "2026-08-01",
+      "tags": ["app", "update"]
+    },
+    {
+      "id": "open-day",
+      "type": "event",
+      "title": "Open Day",
+      "description": "День открытых дверей для абитуриентов и студентов: встречи, презентации и экскурсии.",
+      "externalUrl": "https://satbayev.university/en/events",
+      "source": "satbayev.university",
+      "category": "news",
+      "publishedAt": "2026-09-05",
+      "tags": ["event", "campus"]
+    },
+    {
+      "id": "useful-platforms",
+      "type": "link",
+      "title": "Полезные образовательные платформы",
+      "description": "Подборка платформ и сервисов, которые могут пригодиться студентам в учебе.",
+      "externalUrl": "https://satbayev.university/ru/online-learning",
+      "source": "satbayev.university",
+      "category": "recommendation",
+      "publishedAt": "2026-07-20",
+      "tags": ["learning", "resources"]
+    }
+  ]
+}
