@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "satbayev-website",
+      "type": "link",
+      "title": "Satbayev University",
+      "description": "Официальный сайт университета: новости, поступление, институты и публичная информация.",
+      "externalUrl": "https://satbayev.university/",
+      "source": "satbayev.university",
+      "category": "official",
+      "featured": true,
+      "tags": ["official", "website"]
+    },
+    {
+      "id": "satbayev-official-site",
+      "type": "link",
+      "title": "Official SU Portal",
+      "description": "Официальные документы, структура университета, кафедры и справочные страницы.",
+      "externalUrl": "https://official.satbayev.university/",
+      "source": "official.satbayev.university",
+      "category": "official",
+      "tags": ["official", "website"]
+    },
+    {
+      "id": "satbayev-telegram",
+      "type": "link",
+      "title": "Satbayev University Telegram",
+      "description": "Официальные объявления университета и ежедневные обновления.",
+      "externalUrl": "https://t.me/Satbayev_University_Official",
+      "source": "Telegram",
+      "category": "telegram",
+      "featured": true,
+      "tags": ["telegram", "official"]
+    },
+    {
+      "id": "satbayev-instagram",
+      "type": "link",
+      "title": "Satbayev University Instagram",
+      "description": "Новости кампуса, объявления, поступление и медиа университета.",
+      "externalUrl": "https://www.instagram.com/satbayev_university/",
+      "source": "Instagram",
+      "category": "instagram",
+      "tags": ["instagram", "official"]
+    },
+    {
+      "id": "student-cabinet",
+      "type": "link",
+      "title": "Student Cabinet",
+      "description": "Вход во внутренние академические сервисы студента.",
+      "externalUrl": "https://sso.satbayev.university/",
+      "source": "sso.satbayev.university",
+      "category": "services",
+      "featured": true,
+      "tags": ["services", "student"]
+    },
+    {
+      "id": "online-learning",
+      "type": "link",
+      "title": "Online Learning",
+      "description": "Учебные материалы, онлайн-обучение и цифровые ресурсы.",
+      "externalUrl": "https://satbayev.university/ru/online-learning",
+      "source": "satbayev.university",
+      "category": "education",
+      "tags": ["learning", "education"]
+    },
+    {
+      "id": "student-clubs",
+      "type": "link",
+      "title": "Student Clubs",
+      "description": "Студенческие организации, клубы и кампусные активности.",
+      "externalUrl": "https://satbayev.university/en/stud-life",
+      "source": "satbayev.university",
+      "category": "clubs",
+      "tags": ["clubs", "community"]
+    },
+    {
+      "id": "polytech-online",
+      "type": "link",
+      "title": "Polytech Online",
+      "description": "Студенческое медиа и материалы о жизни университета.",
+      "externalUrl": "https://polytechonline.kz/",
+      "source": "polytechonline.kz",
+      "category": "community",
+      "tags": ["media", "community"]
+    }
+  ]
+}
