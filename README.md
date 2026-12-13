@@ -27,3 +27,5 @@ University coursework, organized by assignment type.
 | `CSE5072--prac11` | [practice/11](practice/11/) |
 | `CSE5072--prac12` | [practice/12](practice/12/) |
 | `CSE5072--prac13` | [practice/13](practice/13/) |
+
+Empty repositories (no files, branches or tags): CSE5072--prac8, https-github.com-nhslo-CSE5072--home8.
